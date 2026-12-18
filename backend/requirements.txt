@@ -1,0 +1,8 @@
+fastapi[standard]
+python-multipart
+chromadb
+sentence-transformers
+openai
+pypdf
+python-dotenv
+ollama

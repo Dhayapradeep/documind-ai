@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Backend generated data
+backend/chroma_db/
+backend/chat_history.db
+backend/.env
+
+# Frontend dependencies and build files
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment variables
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+
+# Next.js
+node_modules/
+.next/
+out/
+
+# Vector database
+chroma_db/
