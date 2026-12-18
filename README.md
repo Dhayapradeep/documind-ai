@@ -4,6 +4,18 @@ An AI-powered document assistant that allows users to upload PDF documents, ask 
 
 DocuMind AI uses **Retrieval-Augmented Generation (RAG)** to retrieve relevant information from uploaded documents and generate context-aware responses using a locally running Large Language Model.
 
+## Application Screenshots
+
+### Dashboard
+![DocuMind AI Dashboard](screenshots/dashboard.png)
+
+### PDF Upload
+![PDF Upload](screenshots/pdf-upload.png)
+
+### AI Chat
+![AI Chat](screenshots/ai-chat.png)
+
+
 ## Features
 
 - **PDF Upload:** Upload and process multiple PDF documents.
